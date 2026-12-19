@@ -18,6 +18,8 @@ The adjusted H1 observed-cluster contrast is -17.25 percentage points, but boots
 
 [Download the versioned source and data ZIP](OCR-Numeral-Fidelity-v1.0.0.zip), extract it, and open the `ocr-numeral-fidelity` folder. All 97 package files and the SHA-256 manifest are inside. The layout below refers to that extracted folder.
 
+Browse the [release files](ocr-numeral-fidelity/) in the repository. Use the versioned ZIP above for the complete package and manifest.
+
 ## Reproduce the analysis
 
 Use Python 3.12. Keep the environment and generated outputs outside this checkout.
