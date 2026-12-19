@@ -1,0 +1,80 @@
+{
+  "analysis": "h1_arabic",
+  "outer_per_scheme": 40,
+  "inner": 99,
+  "status": "limited diagnostic; one fitted generating parameter; not release clearance",
+  "coverage": {
+    "observed_basic_90": {
+      "covered": 31,
+      "total": 40,
+      "coverage": 0.775,
+      "monte_carlo_wilson95": [
+        0.6249690325768998,
+        0.8768390867645927
+      ]
+    },
+    "observed_basic_95": {
+      "covered": 34,
+      "total": 40,
+      "coverage": 0.85,
+      "monte_carlo_wilson95": [
+        0.7092767563351029,
+        0.9293881228267965
+      ]
+    },
+    "observed_percentile_90": {
+      "covered": 17,
+      "total": 40,
+      "coverage": 0.425,
+      "monte_carlo_wilson95": [
+        0.28509392559950375,
+        0.5780493145800893
+      ]
+    },
+    "observed_percentile_95": {
+      "covered": 22,
+      "total": 40,
+      "coverage": 0.55,
+      "monte_carlo_wilson95": [
+        0.3982909179893205,
+        0.6929469218909509
+      ]
+    },
+    "population_basic_90": {
+      "covered": 32,
+      "total": 40,
+      "coverage": 0.8,
+      "monte_carlo_wilson95": [
+        0.652426936536005,
+        0.895000102745623
+      ]
+    },
+    "population_basic_95": {
+      "covered": 33,
+      "total": 40,
+      "coverage": 0.825,
+      "monte_carlo_wilson95": [
+        0.6805000966821227,
+        0.9125458625396409
+      ]
+    },
+    "population_percentile_90": {
+      "covered": 35,
+      "total": 40,
+      "coverage": 0.875,
+      "monte_carlo_wilson95": [
+        0.738878801611489,
+        0.945404997490546
+      ]
+    },
+    "population_percentile_95": {
+      "covered": 38,
+      "total": 40,
+      "coverage": 0.95,
+      "monte_carlo_wilson95": [
+        0.8349612263085903,
+        0.9861793326138516
+      ]
+    }
+  }
+}

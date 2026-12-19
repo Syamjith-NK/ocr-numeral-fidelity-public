@@ -1,0 +1,9 @@
+# Regenerate every number in the paper from the raw trials in raw/.
+# This is the cheap path: minutes, CPU only, no model downloads, no GPU.
+#   python -m venv .venv && . .venv/bin/activate
+#   pip install -r requirements-analysis.txt
+#   python code/analyse.py      # categories, H2, H3, strata
+#   python code/adjusted.py     # H1 as the protocol specifies; a few minutes, scales with cores
+numpy==2.5.3
+pandas==3.0.6
+statsmodels==0.15.0

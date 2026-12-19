@@ -1,0 +1,65 @@
+{
+  "scope": "All ten jobs: first eight replicates match exactly between the full parallel run and serial eight-draw reproduction. Full 2000-draw run not repeated.",
+  "results": [
+    {
+      "analysis": "h1_arabic_observed_draws",
+      "full_draws": 2000,
+      "first_8_serial_parallel_exact_match": true,
+      "warning_fits": 0
+    },
+    {
+      "analysis": "h1_arabic_population_draws",
+      "full_draws": 2000,
+      "first_8_serial_parallel_exact_match": true,
+      "warning_fits": 0
+    },
+    {
+      "analysis": "h1_pooled_observed_draws",
+      "full_draws": 2000,
+      "first_8_serial_parallel_exact_match": true,
+      "warning_fits": 0
+    },
+    {
+      "analysis": "h1_pooled_population_draws",
+      "full_draws": 2000,
+      "first_8_serial_parallel_exact_match": true,
+      "warning_fits": 0
+    },
+    {
+      "analysis": "h2_joint_observed_draws",
+      "full_draws": 2000,
+      "first_8_serial_parallel_exact_match": true,
+      "warning_fits": 0
+    },
+    {
+      "analysis": "h2_joint_population_draws",
+      "full_draws": 2000,
+      "first_8_serial_parallel_exact_match": true,
+      "warning_fits": 110
+    },
+    {
+      "analysis": "h2_script_observed_draws",
+      "full_draws": 2000,
+      "first_8_serial_parallel_exact_match": true,
+      "warning_fits": 0
+    },
+    {
+      "analysis": "h2_script_population_draws",
+      "full_draws": 2000,
+      "first_8_serial_parallel_exact_match": true,
+      "warning_fits": 116
+    },
+    {
+      "analysis": "h2_value_observed_draws",
+      "full_draws": 2000,
+      "first_8_serial_parallel_exact_match": true,
+      "warning_fits": 2
+    },
+    {
+      "analysis": "h2_value_population_draws",
+      "full_draws": 2000,
+      "first_8_serial_parallel_exact_match": true,
+      "warning_fits": 1
+    }
+  ]
+}

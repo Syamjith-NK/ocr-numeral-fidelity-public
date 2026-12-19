@@ -1,0 +1,8 @@
+{
+  "scope": "Every full-run replicate whose original optimizer emitted any warning",
+  "n_warning_fits": 229,
+  "all_alternative_success": true,
+  "all_alternative_finite": true,
+  "max_absolute_effect_difference_pp": 0.00014149462283352676,
+  "status": "Numerical sensitivity only; warnings retained and no inference method certified."
+}

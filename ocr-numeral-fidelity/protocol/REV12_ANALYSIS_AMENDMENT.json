@@ -1,0 +1,26 @@
+{
+  "revision": "rev12-candidate",
+  "date_utc": "2026-10-08T18:18:08.233089+00:00",
+  "status": "post-analysis amendment; not a new preregistration",
+  "raw_data_policy": "Original raw outputs and frozen protocol preserved byte-for-byte; all scoring changes are derived.",
+  "analysis_plan": "H1 Arabic-Indic primary population, pooled H1 exploratory, H2 joint primary and two secondary outcomes. Two explicitly different bootstrap targets; basic and percentile shown without outcome-based selection.",
+  "bootstrap_draws_per_job": 2000,
+  "calibration": "40 outer datasets per scheme, 99 inner draws, H1 Arabic-Indic, one fitted generating setting; diagnostic only",
+  "code_sha256": {
+    "code/build_report.py": "fbdb179d5b8bdfc0551292d0a2771df42308b983cc948b31b8cc5d87bf390460",
+    "code/calibrate.py": "0deff15f80b4da747fe1a2fdbd6717cc5307e0e6092f6940f6b16b83773c6d69",
+    "code/check_warning_fits.py": "213c820bcd8d588fe67f11c56ac64fb5abc95b0a3fae766fbaa77bfa390b5dd9",
+    "code/confirm_run.py": "bb91f0f123d2a72135995a2a569decdd1727f28ee41b11f505af723e077445b3",
+    "code/data_pipeline.py": "e8cea44ffcc9037b248c6738cabd079d553e42835f36f75b175229850889d7df",
+    "code/descriptive.py": "ea940609b085fe449e290481d71e14938d689964a30761daa6170c2346a6d5d1",
+    "code/gen_values.py": "1e82b8b04a1c6d0d6d9b64119d47c237decc9ddb52c84723d0e436d990bb5300",
+    "code/models.py": "282d835c810e2a63bf11ff6f3874c8a10d4a65ed20943156cc07dcad3c1da285",
+    "code/run_all.py": "0b2b02f6d0a24d9159ac3b06a412c479833521450b5ad9806bbbb4a36668c8d7",
+    "code/scoring.py": "085d68e196501bde05be62330335bff444d723930918ab7aff9a70dfd9a9b80c",
+    "code/test_release.py": "0377de869a49711d6eb9866b745b43876ccfffc7e181d26a580c4b9a47404c98",
+    "code/verify.py": "d75aa6bc6b89b0e6636ff1097b1a64322940f5ee709c8c5a451f4393e4beb37a"
+  },
+  "calibration_refinement": "After the initial coverage diagnostic raised concern, retained the same 40 outer datasets and increased conditional inner draws from 99 to 399; not independent additional outer evidence.",
+  "numerical_warning_review": "Every full-run warning-bearing replicate is replayed using L-BFGS-B. Original BFGS estimates and warnings remain unchanged.",
+  "finalized_utc": "2026-10-08T18:34:24.177954+00:00"
+}

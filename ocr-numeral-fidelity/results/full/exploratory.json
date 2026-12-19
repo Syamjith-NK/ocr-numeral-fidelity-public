@@ -1,0 +1,102 @@
+{
+  "empty_outputs": {
+    "point_pp": -7.933333333333334,
+    "ci95_percentile_pp": [
+      -9.733333333333336,
+      -6.133333333333332
+    ],
+    "ci90_percentile_pp": [
+      -9.466666666666669,
+      -6.399999999999998
+    ],
+    "valid_draws": 2000,
+    "attempted_draws": 2000,
+    "seed": 202610081,
+    "status": "exploratory; value-resampling population"
+  },
+  "h2_raw_joint": {
+    "point_pp": -0.5333333333333335,
+    "ci95_percentile_pp": [
+      -1.1333333333333333,
+      0.13333333333333322
+    ],
+    "ci90_percentile_pp": [
+      -1.0666666666666664,
+      0.0
+    ],
+    "valid_draws": 2000,
+    "attempted_draws": 2000,
+    "seed": 202610082,
+    "status": "exploratory; value-resampling population"
+  },
+  "per_model_h1": {
+    "NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct": {
+      "counts": {
+        "A_preserved": 7,
+        "B_all_western": 169
+      },
+      "raw_converted_minus_preserved_pp": 4.733727810650888,
+      "interval_status": "Not computed: sparse or absent comparison arm (<10); no reversal claim."
+    },
+    "Qwen/Qwen2-VL-2B-Instruct": {
+      "counts": {
+        "A_preserved": 0,
+        "B_all_western": 219
+      },
+      "raw_converted_minus_preserved_pp": null,
+      "interval_status": "Not computed: sparse or absent comparison arm (<10); no reversal claim."
+    },
+    "Qwen/Qwen2.5-VL-3B-Instruct": {
+      "counts": {
+        "A_preserved": 4,
+        "B_all_western": 159
+      },
+      "raw_converted_minus_preserved_pp": -18.08176100628931,
+      "interval_status": "Not computed: sparse or absent comparison arm (<10); no reversal claim."
+    },
+    "bakrianoo/arabic-legal-documents-ocr-1.0": {
+      "counts": {
+        "A_preserved": 56,
+        "B_all_western": 95
+      },
+      "raw_converted_minus_preserved_pp": -14.699248120300751,
+      "exploratory_interval": {
+        "point_pp": -14.699248120300751,
+        "ci95_percentile_pp": [
+          -26.736789474275568,
+          -3.6537945655936306
+        ],
+        "ci90_percentile_pp": [
+          -24.650269682341023,
+          -5.426069832840615
+        ],
+        "valid_draws": 2000,
+        "attempted_draws": 2000,
+        "seed": 202610093,
+        "status": "exploratory; value-resampling population"
+      }
+    },
+    "sherif1313/Arabic-English-handwritten-OCR-v3": {
+      "counts": {
+        "A_preserved": 45,
+        "B_all_western": 107
+      },
+      "raw_converted_minus_preserved_pp": -37.69470404984423,
+      "exploratory_interval": {
+        "point_pp": -37.69470404984423,
+        "ci95_percentile_pp": [
+          -53.11204420792707,
+          -20.419227574750835
+        ],
+        "ci90_percentile_pp": [
+          -51.07277705132396,
+          -22.858098711934186
+        ],
+        "valid_draws": 2000,
+        "attempted_draws": 2000,
+        "seed": 202610094,
+        "status": "exploratory; value-resampling population"
+      }
+    }
+  }
+}

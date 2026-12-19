@@ -1,0 +1,6 @@
+{
+  "source": "https://raw.githubusercontent.com/acl-org/acl-style-files/master/acl.sty",
+  "sha256": "19dfeddc2c0e448f3926a0bef048a9db3f3611b46265b760caabd7ada4f361de",
+  "embedding": "Unmodified bytes embedded using filecontents for standalone build",
+  "format_assumption": "ACL 2027 short paper; awaiting venue reply"
+}

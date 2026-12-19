@@ -1,0 +1,43 @@
+{
+  "study": "confirmatory numeral fidelity evaluation",
+  "created_utc": "2026-10-08T04:10:33.262736+00:00",
+  "protocol": {
+    "file": "PREREGISTRATION.md",
+    "sha256": "596f4b1e91dbc5ff650796310579792fe93a34ea845367b150f9cfa1f6adff7d",
+    "frozen_utc": "2026-10-08T03:51:04Z",
+    "immutable_copy": "FROZEN_PREREGISTRATION_2026-10-08T03-51-04Z.md"
+  },
+  "dataset": {
+    "file": "values.json",
+    "sha256": "7cf28cb97be02ed9d3734cf5a3246785a7ff19798411b9f8ca2a3a737c17102a",
+    "seed": 20261008,
+    "n": 100
+  },
+  "generator": {
+    "file": "gen_values.py",
+    "sha256": "835e853e355ae1d7b8ab1949a8fc3bb012ffed52d9f76cd01e4426d1f75874d6"
+  },
+  "environment": {
+    "python": "3.14.7",
+    "torch": "2.14.1",
+    "transformers": "5.19.0",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "device": "mps",
+    "dtype": "bfloat16"
+  },
+  "models_local": [
+    "NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct",
+    "Qwen/Qwen2-VL-2B-Instruct",
+    "Qwen/Qwen2.5-VL-3B-Instruct",
+    "sherif1313/Arabic-English-handwritten-OCR-v3",
+    "bakrianoo/arabic-legal-documents-ocr-1.0"
+  ],
+  "models_withheld": {
+    "gemini-3-flash-preview": "awaiting explicit spending authorisation"
+  },
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 32
+  },
+  "analysis": "repeated measures; mixed-effects random intercepts for test value and model; marginal risk difference via g-computation; cluster bootstrap; TOST +/-10pp"
+}

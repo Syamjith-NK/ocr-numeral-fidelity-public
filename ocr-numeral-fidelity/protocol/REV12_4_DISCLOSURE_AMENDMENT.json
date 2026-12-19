@@ -1,0 +1,13 @@
+{
+  "revision": "rev12.4",
+  "scope": "AI-assistance disclosure updated from direct author information; no statistical change",
+  "reported_tools": [
+    "author-operated AI agents",
+    "Claude",
+    "ChatGPT (author-provided label: Astra)"
+  ],
+  "documented_revision_tool": "Codex",
+  "exact_versions_and_per_tool_tasks": "not specified",
+  "human_contribution_roles": "not specified",
+  "author_approval_of_final_manuscript": "not recorded"
+}

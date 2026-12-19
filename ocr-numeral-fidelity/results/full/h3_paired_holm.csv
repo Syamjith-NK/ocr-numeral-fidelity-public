@@ -1,0 +1,11 @@
+model_a,model_b,n_paired,a_only_correct,b_only_correct,difference_a_minus_b_pp,p_exact_mcnemar,p_holm,reject_05
+NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct,Qwen/Qwen2-VL-2B-Instruct,100,0,0,0.0,1.0,1.0,False
+NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct,Qwen/Qwen2.5-VL-3B-Instruct,100,0,1,-1.0,1.0,1.0,False
+NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct,bakrianoo/arabic-legal-documents-ocr-1.0,100,0,6,-6.0,0.03125,0.1875,False
+NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct,sherif1313/Arabic-English-handwritten-OCR-v3,100,0,30,-30.0,1.862645149230957e-09,1.862645149230957e-08,True
+Qwen/Qwen2-VL-2B-Instruct,Qwen/Qwen2.5-VL-3B-Instruct,100,0,1,-1.0,1.0,1.0,False
+Qwen/Qwen2-VL-2B-Instruct,bakrianoo/arabic-legal-documents-ocr-1.0,100,0,6,-6.0,0.03125,0.1875,False
+Qwen/Qwen2-VL-2B-Instruct,sherif1313/Arabic-English-handwritten-OCR-v3,100,0,30,-30.0,1.862645149230957e-09,1.862645149230957e-08,True
+Qwen/Qwen2.5-VL-3B-Instruct,bakrianoo/arabic-legal-documents-ocr-1.0,100,1,6,-5.0,0.125,0.5,False
+Qwen/Qwen2.5-VL-3B-Instruct,sherif1313/Arabic-English-handwritten-OCR-v3,100,1,30,-29.0,2.9802322387695312e-08,2.384185791015625e-07,True
+bakrianoo/arabic-legal-documents-ocr-1.0,sherif1313/Arabic-English-handwritten-OCR-v3,100,3,27,-24.0,8.430331945419312e-06,5.901232361793518e-05,True

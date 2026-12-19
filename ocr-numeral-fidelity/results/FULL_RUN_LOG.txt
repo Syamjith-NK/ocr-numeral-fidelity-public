@@ -1,0 +1,11 @@
+{'analysis': 'h1_arabic', 'scheme': 'observed', 'n': 344, 'point_pp': -17.25330194428673, 'draws': 2000}
+{'analysis': 'h1_arabic', 'scheme': 'population', 'n': 344, 'point_pp': -17.33234504104274, 'draws': 2000}
+{'analysis': 'h1_pooled', 'scheme': 'observed', 'n': 861, 'point_pp': -12.76110598257198, 'draws': 2000}
+{'analysis': 'h1_pooled', 'scheme': 'population', 'n': 861, 'point_pp': -16.33479102473618, 'draws': 2000}
+{'analysis': 'h2_joint', 'scheme': 'population', 'n': 3000, 'point_pp': -1.3299282451665673, 'draws': 2000}
+{'analysis': 'h2_joint', 'scheme': 'observed', 'n': 3000, 'point_pp': -0.5291497793145129, 'draws': 2000}
+{'analysis': 'h2_value', 'scheme': 'observed', 'n': 3000, 'point_pp': -0.3161795292968109, 'draws': 2000}
+{'analysis': 'h2_value', 'scheme': 'population', 'n': 3000, 'point_pp': -0.4027507574938192, 'draws': 2000}
+{'analysis': 'h2_script', 'scheme': 'population', 'n': 2271, 'point_pp': -2.408994741749584, 'draws': 2000}
+{'analysis': 'h2_script', 'scheme': 'observed', 'n': 2271, 'point_pp': -2.0532121760602915, 'draws': 2000}
+All analyses finished; optimizer failures would have stopped this run.

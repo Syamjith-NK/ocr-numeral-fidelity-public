@@ -1,0 +1,12 @@
+{
+  "raw/confirm_core_Arabic-English-handwritten-OCR-v3.json": "313ad987a46691466c55a21c189dff7d431430bc78727c5857846862014c894a",
+  "raw/confirm_core_Qari-OCR-v0_3-VL-2B-Instruct.json": "7117e5d2da62eae06f4a3f2486ffeff519309bf240649522b9bd5d9bb77e205c",
+  "raw/confirm_core_Qwen2-VL-2B-Instruct.json": "98d6b3f8deaafeac439dc8351d76352568fbaa59562b69d89b5224011435efbc",
+  "raw/confirm_core_Qwen2_5-VL-3B-Instruct.json": "85f21236d74c9e48800d2e392a2616972308d239c228e34aa9e8eae4b063eb31",
+  "raw/confirm_core_arabic-legal-documents-ocr-1_0.json": "b7a476cf18a23ffc3b0273e8e3e0a93bf278f54ae9b45b19cb945668152796e6",
+  "raw/confirm_robust_Arabic-English-handwritten-OCR-v3.json": "100bc04eebd37d9c16dbf34baa6318beb3480b396147e22757ac130f82691a10",
+  "raw/confirm_robust_Qari-OCR-v0_3-VL-2B-Instruct.json": "c95d22db966869b273139e7ef38db42a493d11036d42c3208df8d92fba771adb",
+  "raw/confirm_robust_Qwen2-VL-2B-Instruct.json": "3f38932c99be3e97475100c4993b820f7e6b2ad5d8495cdf0f6b892381161e23",
+  "raw/confirm_robust_Qwen2_5-VL-3B-Instruct.json": "7521936a288f3882311262c3436e288657590c6a9996f459f8dc5714497dec3e",
+  "raw/confirm_robust_arabic-legal-documents-ocr-1_0.json": "5e5f94d2fedf91f521490981f4157ed42e096a09aa9618851bee82f026abffe5"
+}

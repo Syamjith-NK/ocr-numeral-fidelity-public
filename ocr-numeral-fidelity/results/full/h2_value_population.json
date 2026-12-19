@@ -1,0 +1,84 @@
+{
+  "analysis": "h2_value",
+  "role": "H2 secondary outcome",
+  "scheme": "population",
+  "inference_status": "SENSITIVITY; post-analysis specification; independent methods review pending",
+  "n": 3000,
+  "n_condition0": 1500,
+  "n_condition1": 1500,
+  "values": 100,
+  "models": 5,
+  "point_pp": -0.4027507574938192,
+  "raw_difference_pp": -0.26666666666666644,
+  "observed_cluster_point_pp": -0.3161795292968109,
+  "population_integrated_point_pp": -0.4027507574938192,
+  "quadrature_80_vs160_difference_pp": -6.492739679231363e-11,
+  "bootstrap_draws": 2000,
+  "seed": 12104,
+  "fit": {
+    "success": true,
+    "message": "Optimization terminated successfully.",
+    "iterations": 61,
+    "gradient_norm": 2.2999482235715854e-06,
+    "warnings": ""
+  },
+  "fe_mean": [
+    -3.4269002929701218,
+    -0.06398912793737269
+  ],
+  "log_sd_mean": [
+    0.46695553818989255,
+    0.19191437829281424
+  ],
+  "variance_component_plug_in": [
+    2.5444412464762385,
+    1.4678940529687068
+  ],
+  "latent_scale_correlations": {
+    "shared_value_only": 0.348448419682225,
+    "shared_model_only": 0.20102070099918054,
+    "shared_both": 0.5494691206814056
+  },
+  "design_effect": "Not reported: no single equicorrelation design effect for crossed clusters and this nonlinear contrast.",
+  "bootstrap_mean_pp": -0.5320822408406403,
+  "bootstrap_displacement_pp": -0.12933148334682104,
+  "intervals": {
+    "percentile": {
+      "ci95_pp": [
+        -2.5922057103344773,
+        1.4855956466191376
+      ],
+      "ci90_pp": [
+        -2.19848070438108,
+        1.0772245629080932
+      ],
+      "mechanical_rules_only": {
+        "nonzero_two_sided95": false,
+        "tost_equivalence_90": true,
+        "negative_exceeds10_one_sided95": false,
+        "positive_exceeds10_one_sided95": false
+      }
+    },
+    "basic": {
+      "ci95_pp": [
+        -2.291097161606776,
+        1.786704195346839
+      ],
+      "ci90_pp": [
+        -1.8827260778957315,
+        1.3929791893934418
+      ],
+      "mechanical_rules_only": {
+        "nonzero_two_sided95": false,
+        "tost_equivalence_90": true,
+        "negative_exceeds10_one_sided95": false,
+        "positive_exceeds10_one_sided95": false
+      }
+    }
+  },
+  "conditional_odds_ratio": 0.9380151976352662,
+  "conditional_or_vb95_credible": [
+    0.7522983706269437,
+    1.1695791794171602
+  ]
+}

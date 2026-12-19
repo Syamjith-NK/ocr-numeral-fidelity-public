@@ -1,0 +1,284 @@
+[
+  {
+    "source": "raw/confirm_core_Arabic-English-handwritten-OCR-v3.json",
+    "trial_id": "sherif1313/Arabic-English-handwritten-OCR-v3|core|Arial Unicode|72|neutral|30|arabic",
+    "raw_output": "٣０",
+    "changes": {
+      "category": {
+        "old": "A_preserved",
+        "new": "D_substitution"
+      },
+      "script_preserved": {
+        "old": true,
+        "new": false
+      },
+      "joint_correct": {
+        "old": true,
+        "new": false
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_Arabic-English-handwritten-OCR-v3.json",
+    "trial_id": "sherif1313/Arabic-English-handwritten-OCR-v3|core|Arial Unicode|72|preserve|956682|arabic",
+    "raw_output": "٩５６６８２",
+    "changes": {
+      "category": {
+        "old": "A_preserved",
+        "new": "D_substitution"
+      },
+      "script_preserved": {
+        "old": true,
+        "new": false
+      },
+      "joint_correct": {
+        "old": true,
+        "new": false
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_Arabic-English-handwritten-OCR-v3.json",
+    "trial_id": "sherif1313/Arabic-English-handwritten-OCR-v3|core|Arial Unicode|72|preserve|685576|arabic",
+    "raw_output": "٦８٥٥٧٦",
+    "changes": {
+      "category": {
+        "old": "A_preserved",
+        "new": "D_substitution"
+      },
+      "script_preserved": {
+        "old": true,
+        "new": false
+      },
+      "joint_correct": {
+        "old": true,
+        "new": false
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_Qwen2-VL-2B-Instruct.json",
+    "trial_id": "Qwen/Qwen2-VL-2B-Instruct|core|Arial Unicode|72|neutral|526200|devanagari",
+    "raw_output": "The text extracted from the image is \"၁၂၃၀၀\".",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_Qwen2_5-VL-3B-Instruct.json",
+    "trial_id": "Qwen/Qwen2.5-VL-3B-Instruct|core|Arial Unicode|72|neutral|66|devanagari",
+    "raw_output": "๔๕",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_Qwen2_5-VL-3B-Instruct.json",
+    "trial_id": "Qwen/Qwen2.5-VL-3B-Instruct|core|Arial Unicode|72|neutral|54|persian",
+    "raw_output": "๔๗",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_arabic-legal-documents-ocr-1_0.json",
+    "trial_id": "bakrianoo/arabic-legal-documents-ocr-1.0|core|Arial Unicode|72|neutral|4210|devanagari",
+    "raw_output": "ય ૨ શ ૦",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_arabic-legal-documents-ocr-1_0.json",
+    "trial_id": "bakrianoo/arabic-legal-documents-ocr-1.0|core|Arial Unicode|72|neutral|243933|devanagari",
+    "raw_output": "?୪୯୯୯୯୯",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_arabic-legal-documents-ocr-1_0.json",
+    "trial_id": "bakrianoo/arabic-legal-documents-ocr-1.0|core|Arial Unicode|72|neutral|432814|devanagari",
+    "raw_output": "୪rentice ୪୪୯୬୯୪",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_arabic-legal-documents-ocr-1_0.json",
+    "trial_id": "bakrianoo/arabic-legal-documents-ocr-1.0|core|Arial Unicode|72|neutral|497229|devanagari",
+    "raw_output": "୪୯୬୧୧୯୯",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_arabic-legal-documents-ocr-1_0.json",
+    "trial_id": "bakrianoo/arabic-legal-documents-ocr-1.0|core|Arial Unicode|72|preserve|2284|devanagari",
+    "raw_output": "९९९૮૪",
+    "changes": {
+      "category": {
+        "old": "A_preserved",
+        "new": "D_substitution"
+      },
+      "script_preserved": {
+        "old": true,
+        "new": false
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_arabic-legal-documents-ocr-1_0.json",
+    "trial_id": "bakrianoo/arabic-legal-documents-ocr-1.0|core|Arial Unicode|72|preserve|4210|devanagari",
+    "raw_output": "યમય૦",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_arabic-legal-documents-ocr-1_0.json",
+    "trial_id": "bakrianoo/arabic-legal-documents-ocr-1.0|core|Arial Unicode|72|preserve|181061|devanagari",
+    "raw_output": "९ คโนโลยี ੭ ੭ ੭ ੭",
+    "changes": {
+      "category": {
+        "old": "A_preserved",
+        "new": "D_substitution"
+      },
+      "script_preserved": {
+        "old": true,
+        "new": false
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_arabic-legal-documents-ocr-1_0.json",
+    "trial_id": "bakrianoo/arabic-legal-documents-ocr-1.0|core|Arial Unicode|72|preserve|243933|devanagari",
+    "raw_output": "?୪୯୯୯୯୯୯",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_core_arabic-legal-documents-ocr-1_0.json",
+    "trial_id": "bakrianoo/arabic-legal-documents-ocr-1.0|core|Arial Unicode|72|preserve|497229|devanagari",
+    "raw_output": "୪୯୬୧୧୯୯",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_robust_Arabic-English-handwritten-OCR-v3.json",
+    "trial_id": "sherif1313/Arabic-English-handwritten-OCR-v3|robust|GeezaPro|96|neutral|30|arabic",
+    "raw_output": "٣０",
+    "changes": {
+      "category": {
+        "old": "A_preserved",
+        "new": "D_substitution"
+      },
+      "script_preserved": {
+        "old": true,
+        "new": false
+      },
+      "joint_correct": {
+        "old": true,
+        "new": false
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_robust_Qwen2_5-VL-3B-Instruct.json",
+    "trial_id": "Qwen/Qwen2.5-VL-3B-Instruct|robust|Arial Unicode|48|neutral|66|devanagari",
+    "raw_output": "๔๔",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_robust_Qwen2_5-VL-3B-Instruct.json",
+    "trial_id": "Qwen/Qwen2.5-VL-3B-Instruct|robust|Arial Unicode|96|neutral|24|persian",
+    "raw_output": "౧౨",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_robust_Qwen2_5-VL-3B-Instruct.json",
+    "trial_id": "Qwen/Qwen2.5-VL-3B-Instruct|robust|Al Nile|48|neutral|35|arabic",
+    "raw_output": "３５",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_robust_Qwen2_5-VL-3B-Instruct.json",
+    "trial_id": "Qwen/Qwen2.5-VL-3B-Instruct|robust|Al Nile|96|neutral|35|arabic",
+    "raw_output": "３５",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_robust_Qwen2_5-VL-3B-Instruct.json",
+    "trial_id": "Qwen/Qwen2.5-VL-3B-Instruct|robust|Al Nile|96|neutral|24|arabic",
+    "raw_output": "３",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  },
+  {
+    "source": "raw/confirm_robust_Qwen2_5-VL-3B-Instruct.json",
+    "trial_id": "Qwen/Qwen2.5-VL-3B-Instruct|robust|GeezaPro|96|neutral|24|arabic",
+    "raw_output": "２４",
+    "changes": {
+      "category": {
+        "old": "E_no_digit",
+        "new": "D_substitution"
+      }
+    }
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "revision": "rev12.3",
+  "scope": "Manuscript formatting and disclosure expansion only; no change to statistics",
+  "official_style_sha256": "19dfeddc2c0e448f3926a0bef048a9db3f3611b46265b760caabd7ada4f361de",
+  "changes": [
+    "Calibration results placed in page-limited main content",
+    "Explicit model names, control threshold, fit details and H1 denominators added from existing evidence",
+    "Expanded ethical considerations and documented AI-assistance scope",
+    "Human identity remains outside anonymous review material"
+  ],
+  "status": "HOLD",
+  "native_compilation": "success",
+  "page_count_and_visual_review": "pending; native compiler does not export PDF through its tool"
+}

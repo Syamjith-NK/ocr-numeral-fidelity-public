@@ -1,0 +1,6 @@
+model,joint_correct,n,value_correct,wilson95_low_pct,wilson95_high_pct
+NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct,0,100,2,0.0,3.6993498206985693
+Qwen/Qwen2-VL-2B-Instruct,0,100,4,0.0,3.6993498206985693
+Qwen/Qwen2.5-VL-3B-Instruct,1,100,7,0.1767432064140647,5.448619617870533
+bakrianoo/arabic-legal-documents-ocr-1.0,6,100,7,2.7786123963188176,12.476815445895921
+sherif1313/Arabic-English-handwritten-OCR-v3,30,100,51,21.894885294932756,39.584854633346666

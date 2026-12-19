@@ -1,0 +1,11 @@
+prompt,category,count,n
+neutral,A_preserved,112,1500
+neutral,B_all_western,749,1500
+neutral,C_mixed,2,1500
+neutral,D_substitution,213,1500
+neutral,E_no_digit,424,1500
+preserve,A_preserved,93,1500
+preserve,B_all_western,898,1500
+preserve,C_mixed,4,1500
+preserve,D_substitution,200,1500
+preserve,E_no_digit,305,1500

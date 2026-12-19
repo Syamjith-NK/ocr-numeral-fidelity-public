@@ -1,0 +1,827 @@
+{
+  "seed": 20261008,
+  "n": 100,
+  "strata": {
+    "short": [
+      1,
+      2
+    ],
+    "medium": [
+      3,
+      4
+    ],
+    "long": [
+      5,
+      6
+    ]
+  },
+  "excluded_pilot_values": [
+    "1445",
+    "1990",
+    "2026",
+    "350",
+    "7"
+  ],
+  "values": [
+    {
+      "value": "77",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "44",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "33",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "55",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "88",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "66",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "11",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "22",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "99",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "50",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "67",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "76",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "62",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "14",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "35",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "54",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "95",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "30",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "63",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "68",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "86",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "90",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "75",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "24",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "41",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "80",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "74",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "94",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "70",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "2",
+      "stratum": "short",
+      "digits": 1,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "27",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "81",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "59",
+      "stratum": "short",
+      "digits": 2,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "3398",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "3887",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "788",
+      "stratum": "medium",
+      "digits": 3,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "2216",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "2151",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "1134",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "2284",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "3032",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "8100",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "5255",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "5259",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "7426",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "4053",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "3570",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "5706",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "6055",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "6674",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "6067",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "5209",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "1769",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "6709",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "4769",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "4210",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "8159",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "7148",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "4987",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "2089",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "3981",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "4935",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "4316",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "2643",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "7430",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": false,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "1989",
+      "stratum": "medium",
+      "digits": 4,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "333507",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "398334",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "110415",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "165471",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "386481",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "106413",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "181061",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "171044",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "238527",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "509750",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "956682",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "789504",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "509623",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "960500",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "989576",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "59047",
+      "stratum": "long",
+      "digits": 5,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "490376",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": false,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "507885",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "526200",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": true
+    },
+    {
+      "value": "211276",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "685576",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "314677",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": true,
+      "has_zero": false
+    },
+    {
+      "value": "320982",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "96603",
+      "stratum": "long",
+      "digits": 5,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "824987",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "243933",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "432814",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "551482",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "114441",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "707999",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": true
+    },
+    {
+      "value": "866264",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "497229",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "72237",
+      "stratum": "long",
+      "digits": 5,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": false
+    },
+    {
+      "value": "238208",
+      "stratum": "long",
+      "digits": 6,
+      "has_repeat": true,
+      "has_confusable": false,
+      "has_zero": true
+    }
+  ]
+}

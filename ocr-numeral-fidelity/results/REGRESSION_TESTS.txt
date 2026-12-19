@@ -1,0 +1,12 @@
+test_audited_counts (__main__.ReleaseTests.test_audited_counts) ... ok
+test_basic_reflection_and_threshold_direction (__main__.ReleaseTests.test_basic_reflection_and_threshold_direction) ... ok
+test_every_unicode_decimal_block (__main__.ReleaseTests.test_every_unicode_decimal_block) ... ok
+test_explicit_design_against_formula_interface (__main__.ReleaseTests.test_explicit_design_against_formula_interface) ... ok
+test_holm_known_counterexample (__main__.ReleaseTests.test_holm_known_counterexample) ... ok
+test_model_design_and_repeated_fit (__main__.ReleaseTests.test_model_design_and_repeated_fit) ... ok
+test_recorded_failures_and_nondecimal (__main__.ReleaseTests.test_recorded_failures_and_nondecimal) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.733s
+
+OK

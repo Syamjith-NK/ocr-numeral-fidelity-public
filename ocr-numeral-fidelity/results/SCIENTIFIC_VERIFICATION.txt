@@ -1,0 +1,1 @@
+Scientific checks PASS: fresh rescoring of 7,000 trials, control gates, H3 pairing/Holm, denominators, 20,000 draws, optimizer flags and interval/decision arithmetic.

@@ -1,0 +1,7 @@
+prompt,outcome,successes,denominator,rate_pct
+neutral,value,129,1500,8.6
+neutral,joint,41,1500,2.7333333333333334
+neutral,script_fidelity,112,1076,10.408921933085502
+preserve,value,125,1500,8.333333333333334
+preserve,joint,33,1500,2.2
+preserve,script_fidelity,93,1195,7.7824267782426775

@@ -1,0 +1,11 @@
+{
+  "revision": "rev12.2",
+  "scope": "Packaging and bibliography only. No statistical change.",
+  "status": "HOLD",
+  "statistical_source_and_results_unchanged": true,
+  "bibliography_changes": [
+    "FinCriticalED full author list",
+    "Published EMNLP two-author citation"
+  ],
+  "historical_presentation_source": "Stored only in the author archive; not required to reproduce statistics."
+}
